@@ -1,5 +1,5 @@
 ##Features (todo)
-* feature/database - Make all the getters not have List in the method name so it is consistent across everything
+* ~~feature/database - Make all the getters not have List in the method name so it is consistent across everything~~
 * feature/foundation5 - Convert everything over to Foundation5 to prepare the views
 * feature/admin-users - /admin/users/ user listing and ability to edit some basic info about them
 * feature/admin-songs - /admin/song/ ability to add songs and list them
@@ -21,9 +21,9 @@
 * feature/booklets - /username/print-booklet/ ability to print booklets (Free + paid version)
 * feature/community - Top and bottom paid DLC
 
-##Figure out
-* unreleased wishlist? ability to pick/add them, and the top ones under community
-* Report Incorrect/Missing Info? for any song. Auto update certain fields.
+##Next Steps
+* unreleased wishlist. Ability to pick/add them, and the top ones under community
+* Report Incorrect/Missing Info. for any song. Auto update certain fields.
 * Friends
 * Compare songs between friends
 * Place to store FAQ and stuff that used to be in the forums
