@@ -1,7 +1,7 @@
 ##Features (todo)
 * ~~feature/database - Make all the getters not have List in the method name so it is consistent across everything~~
 * ~~feature/auth - Register, Login, Reset Password~~
-* feature/settings - /username/settings/ - ability to edit their settings, add additional info and change a password
+* ~~feature/settings~~ - /username/settings/ - ability to edit their settings, add additional info and change a password
 * feature/admin-users - /admin/users/ user listing and ability to edit some basic info about them
 * feature/admin-songs - /admin/song/ ability to add songs and list them
 * feature/admin-genres - /admin/genres/ listing and add/edit
