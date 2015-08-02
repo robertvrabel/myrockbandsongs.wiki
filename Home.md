@@ -1,14 +1,13 @@
 ##Features (todo)
 * ~~feature/database - Make all the getters not have List in the method name so it is consistent across everything~~
-* feature/auth - Register, Login, Reset Password
+* ~~feature/auth - Register, Login, Reset Password~~
+* feature/settings - /username/settings/ - ability to edit their settings, add additional info and change a password
 * feature/admin-users - /admin/users/ user listing and ability to edit some basic info about them
 * feature/admin-songs - /admin/song/ ability to add songs and list them
 * feature/admin-genres - /admin/genres/ listing and add/edit
 * feature/admin-artists - admin/artists/ listing and add/edit
 * feature/admin-albums - /admin/albums/ listing and add/edit
 * feature/admin-donations - /admin/donations/ listing of donations, and /admin/user-search/ for searching for a user to add a new donation
-* feature/signup - /signup/ ability for users to sign up for an account & reset a password
-* feature/settings - /username/settings/ - ability to edit their settings and change a password
 * feature/donate - ability for people to donate and the list of donors
 * feature/song-listing - /songs/ and /username/songs/ - the song listing (pageination)
 * feature/song-view - /song/1/ - the view of the song. Also the ability to add song, add to wishlist, and Report Incorrect/Missing Info. Ratings
